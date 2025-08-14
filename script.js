@@ -8,9 +8,9 @@ const loseSound = document.getElementById('lose-sound');
 const drawSound = document.getElementById('draw-sound');
 
 const choiceToImage = {
-    'rock': 'グー.png',
-    'paper': 'パー.png',
-    'scissors': 'チョキ.png'
+    'rock': 'guu.png',
+    'paper': 'paa.png',
+    'scissors': 'choki.png'
 };
 
 const resultToImage = {
