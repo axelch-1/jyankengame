@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>じゃんけんゲーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+                <img id="title-image" src="じゃんけんゲーム（透過）.png" alt="じゃんけんゲーム">
+        <div id="player-choice">
+            <img src="グー.png" alt="グー" onclick="play('rock')">
+            <img src="パー.png" alt="パー" onclick="play('paper')">
+            <img src="チョキ.png" alt="チョキ" onclick="play('scissors')">
+        </div>
+        <p id="instruction-text">あなたの手を選んでください</p>
+        <div id="result">
+            <div class="result-display">
+                <p>あなた</p>
+                <img id="player-result-img" src="はてな.png" alt="Player choice">
+            </div>
+            <div class="result-display">
+                <img id="vs-image" src="VS2.png" alt="VS">
+            </div>
+            <div class="result-display">
+                <p>コンピュータ</p>
+                <img id="computer-result-img" src="はてな.png" alt="Computer choice">
+            </div>
+        </div>
+        <p id="result-text"></p>
+        <img id="result-image" src="開始（透過）.png" alt="Result">
+        <audio id="win-sound" src="勝ち.mp3"></audio>
+        <audio id="lose-sound" src="負け.mp3"></audio>
+        <audio id="draw-sound" src="引き分け.mp3"></audio>
+        <script src="script.js"></script>
+    </div>
+</body>
+</html>
